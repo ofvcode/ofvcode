@@ -166,7 +166,7 @@
       <path d="M 1 10.5 L 13 10.5" stroke="#EC4899" stroke-width="1.4" stroke-linecap="round"/><path d="M 3.3 10.5 A 3.7 3.7 0 0 1 10.7 10.5" fill="none" stroke="#F97316" stroke-width="1.5"/><circle cx="11.2" cy="4.2" r="1.1" fill="#38BDF8"/>
     </g>
     <text x="19" y="0" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#F97316">EVENING</text>
-    <text x="132" y="0" class="mono" font-size="11" fill="#0f172a">19:56 EST</text>
+    <text x="132" y="0" class="mono" font-size="11" fill="#0f172a">19:57 EST</text>
     <text x="208" y="0" class="mono" font-size="11" fill="#475569">·  dusk session</text>
     <text x="0" y="16" class="mono" font-size="9.5" letter-spacing="0.9" fill="#94a3b8">DAY / NIGHT · AMERICA/NEW_YORK</text>
   </g>
@@ -187,7 +187,7 @@
     <text x="18" y="91" class="sans" font-size="14.8" fill="#475569">CS student building web apps, Linux tooling, and AI agents.</text>
 
     <text x="0" y="124" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#64748b">ENVIRONMENT</text>
-    <text x="18" y="145" class="mono" font-size="12" fill="#64748b">WM=<tspan fill="#0f172a" font-weight="600">dwm</tspan>   TERM=<tspan fill="#0f172a" font-weight="600">kitty</tspan>   OS=<tspan fill="#0f172a" font-weight="600">linux</tspan>   HARNESS=<tspan fill="#0f172a" font-weight="600">hermes</tspan></text>
+    <text x="18" y="145" class="mono" font-size="12" fill="#64748b">HARNESS=<tspan fill="#0f172a" font-weight="600">hermes</tspan></text>
 
     <!-- AI TOOLS TABLE -->
     <text x="0" y="182" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#64748b">AI TOOLS</text>
@@ -226,16 +226,16 @@
     <!-- TELEMETRY -->
     <text x="0" y="342" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#64748b">TELEMETRY</text>
     <g transform="translate(18, 364)">
-      <text x="0" y="0" class="mono" font-size="12.5" fill="#475569">commits <tspan fill="#0f172a" font-weight="700">251</tspan> <tspan fill="#64748b">(117 in 2026, +6 last 7d)</tspan></text>
+      <text x="0" y="0" class="mono" font-size="12.5" fill="#475569">commits <tspan fill="#0f172a" font-weight="700">252</tspan> <tspan fill="#64748b">(118 in 2026, +7 last 7d)</tspan></text>
       <text x="0" y="21" class="mono" font-size="12.5" fill="#475569">repos   <tspan fill="#0f172a" font-weight="700">20</tspan> <tspan fill="#64748b">(4 public / 16 private · best streak 4d)</tspan></text>
-      <rect x="0.0" y="34.0" width="442.3" height="3" fill="#3178c6"/><rect x="444.3" y="34.0" width="36.5" height="3" fill="#3572A5"/><rect x="482.8" y="34.0" width="24.5" height="3" fill="#663399"/><rect x="509.3" y="34.0" width="20.7" height="3" fill="#7b8ba3"/>
-      <rect x="0.0" y="46.5" width="6" height="6" fill="#3178c6"/><text x="10.0" y="53.0" class="mono" font-size="10.5" fill="#475569">TypeScript <tspan fill="#64748b">81%</tspan></text><rect x="136.0" y="46.5" width="6" height="6" fill="#3572A5"/><text x="146.0" y="53.0" class="mono" font-size="10.5" fill="#475569">Python <tspan fill="#64748b">7%</tspan></text><rect x="248.0" y="46.5" width="6" height="6" fill="#663399"/><text x="258.0" y="53.0" class="mono" font-size="10.5" fill="#475569">CSS <tspan fill="#64748b">4%</tspan></text><rect x="360.0" y="46.5" width="6" height="6" fill="#7b8ba3"/><text x="370.0" y="53.0" class="mono" font-size="10.5" fill="#475569">C <tspan fill="#64748b">4%</tspan></text>
+      <rect x="0.0" y="34.0" width="435.2" height="3" fill="#3178c6"/><rect x="437.2" y="34.0" width="44.1" height="3" fill="#3572A5"/><rect x="483.3" y="34.0" width="24.5" height="3" fill="#663399"/><rect x="509.8" y="34.0" width="20.2" height="3" fill="#7b8ba3"/>
+      <rect x="0.0" y="46.5" width="6" height="6" fill="#3178c6"/><text x="10.0" y="53.0" class="mono" font-size="10.5" fill="#475569">TypeScript <tspan fill="#64748b">80%</tspan></text><rect x="136.0" y="46.5" width="6" height="6" fill="#3572A5"/><text x="146.0" y="53.0" class="mono" font-size="10.5" fill="#475569">Python <tspan fill="#64748b">8%</tspan></text><rect x="248.0" y="46.5" width="6" height="6" fill="#663399"/><text x="258.0" y="53.0" class="mono" font-size="10.5" fill="#475569">CSS <tspan fill="#64748b">4%</tspan></text><rect x="360.0" y="46.5" width="6" height="6" fill="#7b8ba3"/><text x="370.0" y="53.0" class="mono" font-size="10.5" fill="#475569">C <tspan fill="#64748b">4%</tspan></text>
     </g>
 
     <!-- RECENT COMMITS -->
     <text x="0" y="452" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#64748b">RECENT</text>
     <g transform="translate(18, 474)">
-      <text x="0" y="0" class="mono" font-size="11.5" fill="#0284c7">85ed778</text><text x="64" y="0" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">ofvcode</text><text x="184" y="0" class="mono" font-size="11.5" fill="#475569">Redesign profile README with anima…</text>
+      <text x="0" y="0" class="mono" font-size="11.5" fill="#0284c7">37a3243</text><text x="64" y="0" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">ofvcode</text><text x="184" y="0" class="mono" font-size="11.5" fill="#475569">Ship OFVCODE(1) manpage README wit…</text>
       <text x="0" y="21" class="mono" font-size="11.5" fill="#0284c7">0f773c4</text><text x="64" y="21" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">Web-Dev-Setup</text><text x="184" y="21" class="mono" font-size="11.5" fill="#475569">Clean up README and fix commands</text>
       <text x="0" y="42" class="mono" font-size="11.5" fill="#0284c7">5bf8203</text><text x="64" y="42" class="mono" font-size="11.5" font-weight="600" fill="#0f172a">ez-fv</text><text x="184" y="42" class="mono" font-size="11.5" fill="#475569">Clean up README</text>
     </g>
@@ -305,8 +305,8 @@
   <!-- 26-Week Commit Pulse -->
   <g transform="translate(606, 438)">
     <text x="0" y="10" class="mono" font-size="10" letter-spacing="1.4" fill="#64748b">COMMITS · 26W</text>
-    <text x="278" y="10" text-anchor="end" class="mono" font-size="10" fill="#0284c7">+6 this wk</text>
-    <rect x="0.0" y="47.0" width="8.7" height="5.0" fill="#60a5fa"/><rect x="10.7" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="21.4" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="32.1" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="42.8" y="42.7" width="8.7" height="9.3" fill="#60a5fa"/><rect x="53.5" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="64.2" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="74.8" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="85.5" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="96.2" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="106.9" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="117.6" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="128.3" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="139.0" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="149.7" y="18.0" width="8.7" height="34.0" fill="#0284c7"/><rect x="160.4" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="171.1" y="18.0" width="8.7" height="34.0" fill="#0284c7"/><rect x="181.8" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="192.5" y="45.8" width="8.7" height="6.2" fill="#60a5fa"/><rect x="203.2" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="213.8" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="224.5" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="235.2" y="47.0" width="8.7" height="5.0" fill="#60a5fa"/><rect x="245.9" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="256.6" y="39.6" width="8.7" height="12.4" fill="#60a5fa"/><rect x="267.3" y="33.5" width="8.7" height="18.5" fill="#0284c7"/>
+    <text x="278" y="10" text-anchor="end" class="mono" font-size="10" fill="#0284c7">+7 this wk</text>
+    <rect x="0.0" y="47.0" width="8.7" height="5.0" fill="#60a5fa"/><rect x="10.7" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="21.4" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="32.1" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="42.8" y="42.7" width="8.7" height="9.3" fill="#60a5fa"/><rect x="53.5" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="64.2" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="74.8" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="85.5" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="96.2" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="106.9" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="117.6" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="128.3" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="139.0" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="149.7" y="18.0" width="8.7" height="34.0" fill="#0284c7"/><rect x="160.4" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="171.1" y="18.0" width="8.7" height="34.0" fill="#0284c7"/><rect x="181.8" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="192.5" y="45.8" width="8.7" height="6.2" fill="#60a5fa"/><rect x="203.2" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="213.8" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="224.5" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="235.2" y="47.0" width="8.7" height="5.0" fill="#60a5fa"/><rect x="245.9" y="49.5" width="8.7" height="2.5" fill="#e6ecf3"/><rect x="256.6" y="39.6" width="8.7" height="12.4" fill="#60a5fa"/><rect x="267.3" y="30.4" width="8.7" height="21.6" fill="#0284c7"/>
     <line x1="0" y1="56" x2="278" y2="56" stroke="#dfe6ef" stroke-width="1"/>
   </g>
 
@@ -314,12 +314,12 @@
   <g transform="translate(606, 514)">
     <text x="0" y="10" class="mono" font-size="10" letter-spacing="1.4" fill="#64748b">CADENCE · MON–SUN</text>
     <text x="278" y="10" text-anchor="end" class="mono" font-size="10" fill="#94a3b8">peak thu</text>
-    <rect x="2.5" y="22.8" width="34.7" height="31.2" fill="#60a5fa"/><text x="19.9" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">M</text><rect x="42.2" y="39.6" width="34.7" height="14.4" fill="#60a5fa"/><text x="59.6" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">T</text><rect x="81.9" y="33.6" width="34.7" height="20.4" fill="#60a5fa"/><text x="99.3" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">W</text><rect x="121.6" y="18.0" width="34.7" height="36.0" fill="#0284c7"/><text x="139.0" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#0f172a">T</text><rect x="161.4" y="27.6" width="34.7" height="26.4" fill="#60a5fa"/><text x="178.7" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">F</text><rect x="201.1" y="46.8" width="34.7" height="7.2" fill="#60a5fa"/><text x="218.4" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">S</text><rect x="240.8" y="38.4" width="34.7" height="15.6" fill="#60a5fa"/><text x="258.1" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">S</text>
+    <rect x="2.5" y="22.8" width="34.7" height="31.2" fill="#60a5fa"/><text x="19.9" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">M</text><rect x="42.2" y="39.6" width="34.7" height="14.4" fill="#60a5fa"/><text x="59.6" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">T</text><rect x="81.9" y="32.4" width="34.7" height="21.6" fill="#60a5fa"/><text x="99.3" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">W</text><rect x="121.6" y="18.0" width="34.7" height="36.0" fill="#0284c7"/><text x="139.0" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#0f172a">T</text><rect x="161.4" y="27.6" width="34.7" height="26.4" fill="#60a5fa"/><text x="178.7" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">F</text><rect x="201.1" y="46.8" width="34.7" height="7.2" fill="#60a5fa"/><text x="218.4" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">S</text><rect x="240.8" y="38.4" width="34.7" height="15.6" fill="#60a5fa"/><text x="258.1" y="67.0" text-anchor="middle" class="mono" font-size="9.5" fill="#94a3b8">S</text>
   </g>
 
   <!-- Manpage Footer -->
   <line x1="8" y1="616" x2="892" y2="616" stroke="#dfe6ef" stroke-width="1"/>
   <text x="8" y="634" class="mono" font-size="10.5" fill="#94a3b8">linux · web · agents</text>
-  <text x="450" y="634" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">UPDATED DEC 09 · 19:56 EST</text>
+  <text x="450" y="634" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">UPDATED DEC 09 · 19:57 EST</text>
   <text x="892" y="634" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">hash — @ofvcode</text>
 </svg>

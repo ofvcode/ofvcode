@@ -560,7 +560,7 @@ def build_manpage_svg(mode: str, stats: dict, tod: dict, sprites: dict) -> str:
     <text x="18" y="91" class="sans" font-size="14.8" fill="{t['mid']}">CS student building web apps, Linux tooling, and AI agents.</text>
 
     <text x="0" y="124" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="{t['lo']}">ENVIRONMENT</text>
-    <text x="18" y="145" class="mono" font-size="12" fill="{t['lo']}">WM=<tspan fill="{t['hi']}" font-weight="600">dwm</tspan>   TERM=<tspan fill="{t['hi']}" font-weight="600">kitty</tspan>   OS=<tspan fill="{t['hi']}" font-weight="600">linux</tspan>   HARNESS=<tspan fill="{t['hi']}" font-weight="600">hermes</tspan></text>
+    <text x="18" y="145" class="mono" font-size="12" fill="{t['lo']}">HARNESS=<tspan fill="{t['hi']}" font-weight="600">hermes</tspan></text>
 
     <!-- AI TOOLS TABLE -->
     <text x="0" y="182" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="{t['lo']}">AI TOOLS</text>
