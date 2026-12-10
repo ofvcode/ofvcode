@@ -1,21 +1,21 @@
 {
   "year": 2026,
-  "all_time_commits": 251,
-  "commits": 117,
+  "all_time_commits": 254,
+  "commits": 120,
   "total_repos": 20,
   "pub_repos": 4,
   "priv_repos": 16,
   "best_streak": 4,
-  "last7": 6,
+  "last7": 9,
   "top_langs": [
     [
       "TypeScript",
-      81.2,
+      79.9,
       "#3178c6"
     ],
     [
       "Python",
-      6.7,
+      8.1,
       "#3572A5"
     ],
     [
@@ -25,7 +25,7 @@
     ],
     [
       "C",
-      3.8,
+      3.7,
       "#555555"
     ]
   ],
@@ -55,12 +55,12 @@
     1,
     0,
     4,
-    6
+    9
   ],
   "weekday_mon_sun": [
     26,
     12,
-    17,
+    20,
     30,
     22,
     6,
@@ -68,10 +68,10 @@
   ],
   "recent_commits": [
     {
-      "date": "2026-12-10T00:32:39Z",
-      "sha": "85ed778",
+      "date": "2026-12-10T00:59:09Z",
+      "sha": "efd7d8f",
       "repo": "ofvcode",
-      "msg": "Redesign profile README with animated Jord workstation and AI tools bento"
+      "msg": "Use solid crisp white/obsidian for hash wordmark"
     },
     {
       "date": "2026-12-10T00:01:28Z",
