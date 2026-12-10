@@ -1,0 +1,89 @@
+{
+  "year": 2026,
+  "all_time_commits": 251,
+  "commits": 117,
+  "total_repos": 20,
+  "pub_repos": 4,
+  "priv_repos": 16,
+  "best_streak": 4,
+  "last7": 6,
+  "top_langs": [
+    [
+      "TypeScript",
+      81.2,
+      "#3178c6"
+    ],
+    [
+      "Python",
+      6.7,
+      "#3572A5"
+    ],
+    [
+      "CSS",
+      4.5,
+      "#663399"
+    ],
+    [
+      "C",
+      3.8,
+      "#555555"
+    ]
+  ],
+  "weekly_26": [
+    1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    0,
+    11,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    4,
+    6
+  ],
+  "weekday_mon_sun": [
+    26,
+    12,
+    17,
+    30,
+    22,
+    6,
+    13
+  ],
+  "recent_commits": [
+    {
+      "date": "2026-12-10T00:32:39Z",
+      "sha": "85ed778",
+      "repo": "ofvcode",
+      "msg": "Redesign profile README with animated Jord workstation and AI tools bento"
+    },
+    {
+      "date": "2026-12-10T00:01:28Z",
+      "sha": "0f773c4",
+      "repo": "Web-Dev-Setup",
+      "msg": "Clean up README and fix commands"
+    },
+    {
+      "date": "2026-12-10T00:01:25Z",
+      "sha": "5bf8203",
+      "repo": "EZ-Terminal-File-Viewer",
+      "msg": "Clean up README"
+    }
+  ]
+}

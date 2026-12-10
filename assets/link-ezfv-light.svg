@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 86 26" width="86" height="26" role="img" aria-label="ez-fv(1)">
+  <style><![CDATA[.mono { font-family: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }]]></style>
+  
+  <text x="2" y="17" class="mono" font-size="12.5" font-weight="600" fill="#0f172a">ez-fv(1)</text>
+  <path d="M 70 16 L 76.5 9.5 M 71.5 9.5 L 76.5 9.5 L 76.5 14.5" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="2" y1="24" x2="80" y2="24" stroke="#dfe6ef" stroke-width="1"/>
+</svg>
