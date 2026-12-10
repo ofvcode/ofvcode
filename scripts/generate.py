@@ -553,7 +553,7 @@ def build_manpage_svg(mode: str, stats: dict, tod: dict, sprites: dict) -> str:
   <!-- LEFT MANPAGE COLUMN -->
   <g transform="translate(8, 80)">
     <text x="0" y="0" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="{t['lo']}">NAME</text>
-    <text x="18" y="34" class="sans" font-size="38" font-weight="780" letter-spacing="-1.6" fill="url(#name-grad)">hash</text>
+    <text x="18" y="34" class="sans" font-size="38" font-weight="780" letter-spacing="-1.6" fill="{t['hi']}">hash</text>
     <text x="114" y="32" class="mono" font-size="14" fill="{t['mid']}">— professional vibecoder</text>
 
     <text x="0" y="68" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="{t['lo']}">DESCRIPTION</text>
